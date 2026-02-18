@@ -1,1 +1,2 @@
 # Autofinanciamiento
+Los medios de financiación que no proceden ni de una nueva aportación de los socios, ni de un aumento de las posiciones deudoras, sino que la empresa genera por sí misma, constituyen lo que normalmente se llama autofinanciamiento. O sea, el autofinanciamiento está originado por la empresa en su propia actividad y lo constituye esencialmente la utilidad retenida en cualquiera de sus formas, más todo egreso, que deducido de los ingresos o de las propias utilidades no haya sido efectivamente abonado. 
